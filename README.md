@@ -12,9 +12,12 @@ I start from the problem, pick the architecture that fits it, then direct AI age
 - **EnvDiff Fingerprint Auditor** — offline Chrome extension (Manifest V3) that audits browser fingerprint surfaces: WebGL hashes, Canvas 2D, AudioContext, WebRTC, media devices and keystroke dynamics.
 - **Batot Gallery** — bilingual Arabic/English e-commerce platform (Next.js, Supabase, Cloudinary, Vercel) with product customization, Telegram order notifications and Bosta shipping integration. → [batotgallery.vercel.app](https://batotgallery.vercel.app)
 - **Sport Direction** — sports agency site (React, Vite, Supabase, Netlify). → [sportdirection.agency](https://sportdirection.agency)
-- **Doctor Management System** — ASP.NET Core backend in C# with EF Core migrations, auth and appointment endpoints, running on a seeded in-memory database. → [repository](https://github.com/M-S-H10/DoctorManagementSystem)
 - **AI Fitness Coaching App** — Flutter (Android) app with Gemini integration for workout logging, progressive overload tracking and rest timers.
 - **Dual-Agent Architect-Reviewer Protocol** — a working method for two AI agents (architect/reviewer and builder/tester) coordinated through a `.ai-bridge/` folder with `PLAN.md`, `HANDOFF.md`, `REVIEW.md` and `DIFF.patch`.
+
+### Team project
+
+- **Doctor Management System** — an ASP.NET Core backend for doctor appointments (EF Core migrations, auth and booking endpoints, seeded in-memory database), built by a team; I contributed to it. → [repository](https://github.com/M-S-H10/DoctorManagementSystem)
 
 ### Stacks I ship with
 
@@ -44,7 +47,9 @@ Hypertrophy training and calisthenics, currently working toward a one-arm pull-u
 
 **محمد سيد** — طالب علوم حاسب في الجيزة، أبني أنظمة ومنتجات كاملة بالاعتماد على اختيار المعمارية أولاً ثم توجيه وكلاء الذكاء الاصطناعي للتنفيذ والاختبار والنشر.
 
-**من اللي بنيته:** Tartib (تطبيق ويندوز أوفلاين لتنظيم الملفات والبحث فيها باللغة الطبيعية)، EnvDiff (إضافة كروم لتدقيق بصمة المتصفح)، Batot Gallery (منصة تجارة إلكترونية عربي/إنجليزي)، Sport Direction (موقع وكالة رياضية)، نظام إدارة عيادات بـ ASP.NET Core، تطبيق لياقة بـ Flutter وGemini، وبروتوكول عمل بين وكيلين للذكاء الاصطناعي.
+**من اللي بنيته:** Tartib (تطبيق ويندوز أوفلاين لتنظيم الملفات والبحث فيها باللغة الطبيعية)، EnvDiff (إضافة كروم لتدقيق بصمة المتصفح)، Batot Gallery (منصة تجارة إلكترونية عربي/إنجليزي)، Sport Direction (موقع وكالة رياضية)، تطبيق لياقة بـ Flutter وGemini، وبروتوكول عمل بين وكيلين للذكاء الاصطناعي.
+
+**مشروع جماعي:** ساهمت مع فريق في نظام إدارة عيادات بـ ASP.NET Core.
 
 **الخبرة:** تقييم نماذج الذكاء الاصطناعي على Outlier.ai بتقييم جودة 4.40/5، واختبار برمجيات على Test.io وuTest، وتفريغ وتوطين بيانات على OneForma، وبناء مواقع ومنتجات لعملاء حقيقيين من الفكرة للنشر.
 
