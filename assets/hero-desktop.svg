@@ -52,7 +52,7 @@
       @keyframes cardglow { 0%,100% { opacity:.15 } 50% { opacity:.55 } }
       .flick { animation: flick 6s steps(1,end) infinite; }
       @keyframes flick { 0%,96% { opacity:1 } 97% { opacity:.35 } 98% { opacity:1 } 99% { opacity:.5 } 100% { opacity:1 } }
-      @media (prefers-reduced-motion: reduce) { .eyepulse,.cursor,.scanline,.flow,.cardglow,.bloom,.ring,.sweep,.sweep-m,.flick { animation: none } }
+      
     </style>
   </defs>
 <rect width="1280" height="340" fill="#06060B"/>
